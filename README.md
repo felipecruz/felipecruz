@@ -23,6 +23,9 @@ My work combines applied optimisation, ML, and production-grade Python systems.
 
 ## Featured open source
 
+- **[Ygaraty](https://github.com/ygaraty/ygaraty)**: native GPU inference & distributed training engine (Metal, Vulkan, AMD ROCm/HIP, WebGPU) with zero PyTorch dependencies and native GPU Muon. Used to train two open 60M EN↔PT-BR translation models from scratch (~4.5h each):
+  - **[`ygaraty-en-ptbr-60m`](https://huggingface.co/Ygaraty/ygaraty-en-ptbr-60m)** — 45.20 BLEU / 68.84 chrF / 66.92 chrF2++ on FLORES-200 `devtest` (beats Argos Translate on chrF & chrF2++, matches on BLEU).
+  - **[`ygaraty-ptbr-en-60m`](https://huggingface.co/Ygaraty/ygaraty-ptbr-en-60m)** — 43.30 BLEU / 68.42 chrF on FLORES-200 `devtest` and #1 on conversational PT-BR→EN (57.78 BLEU / 73.03 chrF2++).
 - **[ffs](https://github.com/felipecruz/ffs)**: a "stupid obvious" file searcher written in Zig. It is faster than ripgrep in most tests.
 - **[fds](https://github.com/felipecruz/fds)**: fast string search for Parquet and Arrow files. A clean Zig utility.
 - **[coopy](https://github.com/felipecruz/coopy)**: used across a broad range of Python projects, from retail totems to expositions.
